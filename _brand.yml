@@ -1,0 +1,94 @@
+#======================================
+# MERIDIAN 2.0 — Brand definition for Quarto
+# Jose Miguel Leon P. — Estadístico
+#======================================
+
+meta:
+  name: "Jose Miguel Leon"
+  description: "Estadístico — investigación aplicada, docencia y análisis de datos"
+
+color:
+  palette:
+    midnight: "#17324D"
+    ocean: "#365C76"
+    slate: "#7A92A4"
+    mist: "#DCE6EC"
+    forest: "#456454"
+    sage: "#A8B9AE"
+    bronze: "#B9793A"
+    amber: "#D6A06A"
+    sand: "#F6F3EE"
+    ivory: "#FAF8F4"
+    stone: "#D5D8D8"
+    cloud: "#ECEFED"
+    graphite: "#2F3338"
+    charcoal: "#232629"
+
+  # Roles funcionales — cada color cumple un propósito, no decorativo
+  foreground: charcoal
+  background: ivory
+  primary: midnight       # Identidad de marca: navbar, headings, botones principales
+  secondary: bronze       # Único acento cálido — uso deliberado y escaso
+  tertiary: ocean         # Enlaces e interacción
+  success: forest
+  info: ocean
+  warning: amber
+  danger: "#8C3B3B"
+  light: sand
+  dark: graphite
+  link: ocean
+
+typography:
+  fonts:
+    - family: "Libertinus Serif"
+      source: file
+      files:
+        - path: fonts/libertinus/LibertinusSerif-Regular.woff2
+          weight: 400
+        - path: fonts/libertinus/LibertinusSerif-Bold.woff2
+          weight: 700
+        - path: fonts/libertinus/LibertinusSerif-Italic.woff2
+          weight: 400
+          style: italic
+        - path: fonts/libertinus/LibertinusSerif-SemiBold.woff2
+          weight: 600
+    - family: "Libertinus Sans"
+      source: file
+      files:
+        - path: fonts/libertinus/LibertinusSans-Regular.woff2
+          weight: 400
+        - path: fonts/libertinus/LibertinusSans-Bold.woff2
+          weight: 700
+    - family: "Latin Modern Roman"
+      source: file
+      files:
+        - path: fonts/latinmodern/LMRoman10-Regular.woff2
+          weight: 400
+        - path: fonts/latinmodern/LMRoman10-Italic.woff2
+          weight: 400
+          style: italic
+    - family: "Libertinus Mono"
+      source: file
+      files:
+        - path: fonts/libertinus/LibertinusMono-Regular.woff2
+          weight: 400
+
+  base:
+    family: "Libertinus Sans"
+    size: 1.05rem
+    line-height: 1.65
+
+  headings:
+    family: "Libertinus Serif"
+    weight: 600
+    line-height: 1.2
+    color: midnight
+
+  monospace:
+    family: "Libertinus Mono"
+    size: 0.9em
+
+  link:
+    color: ocean
+    decoration: none
+    weight: 500

@@ -1,133 +1,152 @@
 ---
-title: "Curriculum Vitae"
 format:
   html:
     toc: false
     page-layout: full
 ---
 
-::: {.cv-header style="text-align: center;"}
-# Jose Miguel Leon Puentes
-
-### Statistics Intern
-
-*Last updated September 2025*
+::: {.page-header}
+# Curriculum Vitae
 :::
 
-------------------------------------------------------------------------
-
-## Personal Information
-
-::::: columns
-::: {.column width="50%"}
--   **Phone:** +57 3208716294\
--   **Email:** [jmlion\@proton.me](mailto:jmlion@proton.me)
+::: {.cv-updated}
+Last updated July 2026
 :::
 
-::: {.column width="50%"}
--   **LinkedIn:** [linkedin.com/in/jmlion](https://www.linkedin.com/in/jmlion)\
--   **Location:** Bogotá, D. C., Colombia
-:::
-:::::
+<hr class="page-rule">
 
-------------------------------------------------------------------------
+[Download Printable PDF](files/cv.pdf){.btn-download} 
+
+::: {.social-icons}
+[{{< fa solid phone >}} +57 320 871 6294](tel:+573208716294){.btn-social}
+[{{< fa solid envelope >}} joleonp@unal.edu.co](mailto:joleonp@unal.edu.co){.btn-social}
+[{{< fa brands linkedin >}} linkedin.com/in/jmlion](https://www.linkedin.com/in/jmlion){.btn-social}
+[{{< fa solid location-dot >}} Bogotá D.C., Colombia]{.btn-social}
+:::
 
 ## Professional Profile
 
 ::: {style="text-align: justify;"}
-Final-year Statistics student with a focus on sampling, spatio-temporal data analysis, and econometrics. I am passionate about applying statistics as a tool to address complex problems in interdisciplinary contexts, particularly in economic, biological, and social domains. I stand out for my analytical skills, commitment, and intellectual curiosity—qualities that allow me to combine methodological rigor with an applied perspective, building bridges between statistics and other disciplines, and generating reliable evidence to support strategic decisions grounded in data and context.
+Statistician awaiting formal conferral in August 2026, with specialized expertise in experimental design, data modelling, sampling, and econometric spatio-temporal analysis. I am interested in applying statistical methods as tools to address complex problems in interdisciplinary contexts, particularly in economic, biological, and social fields. Active research member of the Statistics and Data Analysis Research Group at the National University of Colombia. I am characterized by strong analytical skills, commitment, and intellectual curiosity — qualities that enable me to combine methodological rigor with an applied perspective, aimed at building bridges between statistics and other disciplines and generating reliable evidence to support strategic, data- and context-driven decision-making.
 :::
 
-------------------------------------------------------------------------
+## Technical Skills
 
-## Skills
-
-::::: columns
-::: {.column width="50%"}
--   Statistical data analysis and modeling\
-
--   Time series and spatial data analysis\
-
--   Applied machine learning and Bayesian methods\
-
--   Multivariate analysis and dimensionality reduction\
-
--   Experimental design and survey methodology\
-
--   Programming in R, SAS, Python, and SQL\
-
--   Data wrangling, integration, and cleaning\
-
--   Reproducible reporting with LaTeX, Quarto, and Markdown\
+::: {.skills-grid}
+::: {.skill-category}
+::: {.page-eyebrow}
+STATISTICS
+:::
+::: {.skill-list}
+Econometric Modelling, Quantitative Finance, Multivariate Analysis, Bayesian Methods & Machine Learning, Experimental Design, Survey Methodology, Data Ethics & Privacy.
+:::
 :::
 
-::: {.column width="50%"}
--   Data visualization and storytelling with Power BI, Shiny, and Tableau\
-
--   Version control and collaborative work with Git/GitHub\
-
--   Advanced use of Microsoft 365 tools\
-
--   Effective communication and results presentation\
-
--   Teamwork and collaborative leadership\
-
--   Data ethics and privacy in statistical analysis\
-
--   **Languages**\
-
-    -   Spanish: Native\
-    -   English: Advanced\
-    -   French: Beginner
+::: {.skill-category}
+::: {.page-eyebrow}
+COMPUTING
 :::
-:::::
-
-------------------------------------------------------------------------
-
-## Work Experience
-
-::: timeline
--   **Teaching Assistant** – *National University of Colombia*\
-    *Apr 2025 – Aug 2025*\
-    Supported teaching in undergraduate courses on Biostatistics, Probability and Fundamental Statistics, assisting students from various disciplines. Developed guide materials to apply course concepts through R programming, reinforcing statistical learning and practice.
-
--   **Research Assistant** – *National University of Colombia – Ministry of Education*\
-    *Oct 2024 – Apr 2025*\
-    Led quantitative analysis in a research project funded by the Ministry of Education on student retention, identifying key socioeconomic, academic, and personal factors. Conducted multivariate analyses and survey processing using sampling and inference methods. Prepared reports and presentations to support strategies for improving retention and educational outcomes.
-
--   **Bilingual Customer Service Representative** – *SharkNinja, Inc.*\
-    *Nov 2020 – Apr 2021*\
-    Provided customer support for international clients, managing service inquiries, troubleshooting technical issues, and offering product guidance. Delivered personalized assistance and supported sales efforts to ensure customer satisfaction and build strong client relationships.
+::: {.skill-list}
+R (Tidyverse, RMarkdown, Quarto) & Python (Pandas, NumPy), SAS, SQL, Excel. Data Wrangling, Integration and Cleaning. Web Scraping & Automation, Prompt Engineering, Version Control (Git/GitHub). HTML/CSS for Report Customization.
+:::
 :::
 
-------------------------------------------------------------------------
+::: {.skill-category}
+::: {.page-eyebrow}
+VISUALIZATION
+:::
+::: {.skill-list}
+Dashboard Development: Power BI, Tableau, Shiny. Libraries: ggplot2, Plotly, Matplotlib, Seaborn. Data Storytelling & Visual Communication.
+:::
+:::
+
+::: {.skill-category}
+::: {.page-eyebrow}
+LANGUAGES
+:::
+::: {.skill-list}
+Spanish: Native · English: Advanced (C1) · French: Intermediate (B2)
+:::
+:::
+:::
+
+## Professional Experience
+
+<div class="research-card">
+<div class="card-body">
+<div class="card-tag">Internship</div>
+<h3>Markets Data Analyst — Citibank S.A.</h3>
+<p class="card-abstract"><em>Dec 2025 – Jun 2026</em><br>
+Embedded in the Corporate FX Sales &amp; Solutions Trading Desk, leveraging statistical analysis to drive strategy for a high-volume operation across the Andean Region. Developed business intelligence reports, quantitative insights on client behavior patterns, and regional expansion strategies, while optimizing pipeline management, data workflows, and delivering statistically-backed market research for corporate clients.</p>
+</div>
+</div>
+
+<div class="research-card">
+<div class="card-body">
+<div class="card-tag consulting">Consulting</div>
+<h3>Statistical Consultant — National University of Colombia</h3>
+<p class="card-abstract"><em>Aug 2025 – Dec 2025</em><br>
+Provided biostatistical consulting to the Departments of Pathology and Pharmacy (Neuroscience), with responsibility for the development and evaluation of experimental designs for in vitro cytotoxicity and cell viability studies. Assessed treatment efficacy across multiple glioblastoma cell lines, ensuring rigorous statistical validation of graduate-level biological research.</p>
+</div>
+</div>
+
+<div class="research-card">
+<div class="card-body">
+<div class="card-tag">Teaching</div>
+<h3>Teaching Assistant — National University of Colombia</h3>
+<p class="card-abstract"><em>Apr 2025 – Dec 2025</em><br>
+Supported teaching in undergraduate courses on Biostatistics and Fundamental Statistics, assisting students from various disciplines. Developed guide materials to apply course concepts through R programming, reinforcing statistical learning and practice.</p>
+</div>
+</div>
+
+<div class="research-card">
+<div class="card-body">
+<div class="card-tag">Research</div>
+<h3>Research Assistant — National University of Colombia · Ministry of Education</h3>
+<p class="card-abstract"><em>Oct 2024 – Apr 2025</em><br>
+Led quantitative analysis in a research project on student retention, identifying key socioeconomic, academic, and personal factors. Conducted multivariate analyses and survey processing using sampling and inference methods. Prepared reports and presentations to support strategies for improving retention and educational outcomes.</p>
+</div>
+</div>
+
+<div class="research-card">
+<div class="card-body">
+<div class="card-tag">Customer Service</div>
+<h3>Bilingual Customer Service Representative — SharkNinja, Inc.</h3>
+<p class="card-abstract"><em>Nov 2020 – Apr 2021</em><br>
+Provided customer support for international clients, managing service inquiries, troubleshooting technical issues, and offering product guidance. Delivered personalized assistance and supported sales efforts to ensure customer satisfaction and build strong client relationships.</p>
+</div>
+</div>
 
 ## Academic Events
 
--   **Speaker (Oral Presentation)** – *34th International Symposium on Statistics*\
-    *Jul 29 – Aug 1, 2025, Pasto, Colombia*\
-    *Latent structures of the care economy in Colombia: an approach using mixture models and statistical learning.*
+<div class="event-card">
+<div class="event-meta">Jul 14–17, 2025 · Bogotá, Colombia</div>
+<div class="card-tag">Poster</div>
+<h3>35th International Symposium on Statistics — Volatility Modelling of Log-Returns for Domestic Dry Parchment Coffee Prices in Colombia</h3>
+</div>
 
--   **Speaker (Workshop)** – *38th Latin American Meeting on Mathematics Education*\
-    *Jul 20 – 26, 2025, Bogotá, Colombia*\
-    *Mathematical modeling through allometry: strategies for classroom teaching.*
+<div class="event-card">
+<div class="event-meta">Jul 9–11, 2025 · Cali, Colombia</div>
+<div class="card-tag">Oral Communication</div>
+<h3>34th Annual IAFFE Conference — Latent structures of the care economy in Colombia: an approach using mixture models and statistical learning</h3>
+</div>
 
-------------------------------------------------------------------------
+<div class="event-card">
+<div class="event-meta">Jul 29 – Aug 1, 2025 · Pasto, Colombia</div>
+<div class="card-tag">Oral Communication</div>
+<h3>34th International Symposium on Statistics — Latent structures of the care economy in Colombia: an approach using mixture models and statistical learning</h3>
+</div>
+
+<div class="event-card">
+<div class="event-meta">Jul 20–26, 2025 · Bogotá, Colombia</div>
+<div class="card-tag">Workshop</div>
+<h3>38th Latin American Meeting on Mathematics Education — Mathematical modeling through allometry: strategies for classroom teaching</h3>
+</div>
 
 ## Educational Background
 
--   **National University of Colombia** – Bogotá, Colombia\
-    *B.Sc. in Statistics (Ongoing)*
-
--   **International Language Academy of Canada** – Toronto, Canada\
-    *Cambridge English Program, 2020*
-
--   **Colegio Colsubsidio Ciudadela** – Bogotá, Colombia\
-    *High School Diploma, Physics & Mathematics emphasis, 2019*
-    
-    
-------------------------------------------------------------------------
-
-::: {style="text-align: center;"}
-Download Printable Version of the [Resume](files/JOSE MIGUEL LEON PUENTES - ESTADÍSTICA - BOGOTÁ.pdf)
+::: {.edu-list}
+- [2026]{.edu-year} Bachelor of Science in Statistics (B.Sc.) — National University of Colombia, Bogotá, Colombia
+- [2020]{.edu-year} Cambridge English Program (Immersion) — International Language Academy of Canada, Toronto, Canada
+- [2019]{.edu-year} High School Diploma, Physics & Mathematics emphasis — Colegio Colsubsidio Ciudadela, Bogotá, Colombia
 :::

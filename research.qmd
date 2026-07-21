@@ -1,45 +1,92 @@
 ---
-title: "Publications and Manuscripts"
 format: html
+toc: false
 ---
-
-### Latent structures of the care economy in Colombia:An approach with mixture models, econometric models and statistical learning
-
-<head>
-
-```{=html}
-<style>
-    .pdf-style {
-      width: 100%; /* El 100% del ancho del contenedor */
-      height: 80vh; /* El 80% de la altura de la ventana (viewport) */
-      border: 1px solid #ddd;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    }
-  </style>
-```
-
-</head>
-
-<body>
-
-<embed src="files/Slides___Simposio.pdf" type="application/pdf" class="pdf-style" />
-
-</body>
-
-::: {style="text-align: center;"}
-[Published version on Memories of the 34th International Symposium on Statistics](files/doc_memorias.pdf)
+::: {.page-header}
+# Research
 :::
-
-### Mathematical modeling through allometry: strategies for classroom teaching
-
-<body>
-
+<hr class="page-rule">
+::: {.section-nav}
+[Presentations](#presentations)
+[Academic Projects](#academic-projects)
+[Consulting](#consulting)
+:::
+## Presentations {#presentations}
+<div class="research-card">
+<img src="pics/research/care-economy2.jpg" alt="" class="card-thumb">
+<div class="card-body">
+<div class="card-tag">Oral Communication</div>
+<h3>Latent structures of the care economy in Colombia: An approach with mixture models, econometric models and statistical learning</h3>
+<p class="card-abstract">ADD A 2–3 SENTENCE ABSTRACT HERE — briefly describe the research question, method, and key finding.</p>
+<details>
+<summary>View conference slides</summary>
+```{=html}
+<embed src="files/Slides___Simposio.pdf" type="application/pdf" class="pdf-style" />
+```
+</details>
+<p class="card-link">[Published version — Memories of the 34th International Symposium on Statistics](files/doc_memorias.pdf)</p>
+</div>
+</div>
+<div class="research-card">
+<img src="pics/research/allometry2.jpg" alt="" class="card-thumb">
+<div class="card-body">
+<div class="card-tag">Oral Communication</div>
+<h3>Mathematical modeling through allometry: strategies for classroom teaching</h3>
+<p class="card-abstract">ADD A 2–3 SENTENCE ABSTRACT HERE — briefly describe the research question, method, and key finding.</p>
+<details>
+<summary>View Session 1 slides</summary>
+```{=html}
 <embed src="files/Presentación Modelación Alometría  Sesión 1.pdf" type="application/pdf" class="pdf-style" />
-
-</body>
-
-<body>
-
+```
+</details>
+<details>
+<summary>View Session 2 slides</summary>
+```{=html}
 <embed src="files/Presentación Modelación Alometría Sesión 2.pdf" type="application/pdf" class="pdf-style" />
-
-</body>
+```
+</details>
+</div>
+</div>
+<div class="research-card">
+<img src="pics/research/coffee-volatility2.jpeg" alt="" class="card-thumb">
+<div class="card-body">
+<div class="card-tag">Poster</div>
+<h3>Volatility Modelling of Log-Returns for Domestic Dry Parchment Coffee Prices in Colombia</h3>
+<p class="card-abstract">ADD A 2–3 SENTENCE ABSTRACT HERE — briefly describe the research question, method, and key finding.</p>
+</div>
+</div>
+## Academic Projects {#academic-projects}
+<div class="research-card">
+<div class="card-body">
+<div class="card-tag academic-project">Thesis</div>
+<h3>A Multivariate Statistical Framework for FX Market Microstructure: Behavioral Segmentation of Corporate Clients</h3>
+<p class="card-abstract">ADD A 2–3 SENTENCE ABSTRACT HERE — briefly describe the research question, method, and key finding.</p>
+</div>
+</div>
+<div class="research-card">
+<div class="card-body">
+<div class="card-tag academic-project">Paper Review</div>
+<h3>Statistical Inference with Nonignorable Non-Probability Survey Samples. Liu, Y., Yuan, M., Li, P., & Wu, C. (2024).</h3>
+<p class="card-abstract">ADD A 2–3 SENTENCE ABSTRACT HERE — briefly describe the research question, method, and key finding.</p>
+</div>
+</div>
+<div class="research-card">
+<div class="card-body">
+<h3>Modelado jerárquico Bayesiano del puntaje global Saber 11 en Colombia: desigualdad territorial, factores estructurales y efectos del conflicto armado</h3>
+<p class="card-abstract">ADD A 2–3 SENTENCE ABSTRACT HERE — briefly describe the research question, method, and key finding.</p>
+</div>
+</div>
+<div class="research-card">
+<div class="card-body">
+<h3>Statistical Thinking</h3>
+<p class="card-abstract">ADD A 2–3 SENTENCE ABSTRACT HERE — briefly describe the research question, method, and key finding.</p>
+</div>
+</div>
+## Consulting {#consulting}
+<div class="research-card">
+<div class="card-body">
+<div class="card-tag consulting">Master's Thesis</div>
+<h3>Evaluación del efecto citotóxico del extracto etanólico y fracciones obtenidas de hojas de <em>Erythroxylum novogranatense</em> var. <em>novogranatense</em> en líneas celulares de glioblastoma</h3>
+<p class="card-abstract">ADD A 2–3 SENTENCE ABSTRACT HERE — briefly describe the research question, method, and key finding.</p>
+</div>
+</div>
