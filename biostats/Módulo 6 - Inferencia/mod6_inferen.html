@@ -2,14 +2,17 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Jose Miguel Leon Puentes">
 
-<title>Módulo 6: Inferencia Estadística – Jose Miguel Leon P.</title>
+<title>Módulo 6: Inferencia Estadística – Jose Miguel Leon</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -72,10 +75,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15b3ce8903a772dc1b7165b9dad55031.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-4b51189c3a06534c39fbccda932e2530.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15b3ce8903a772dc1b7165b9dad55031.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-dfb324f25d9b1687192fa8be62ac8f9c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-17e23e9b474a097c3e746fec6ae25797.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-7bc59ef51e5d9287b39412dbc3d334d3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-17e23e9b474a097c3e746fec6ae25797.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -107,7 +114,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons/css/academicons.min.css">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -120,7 +127,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN") {
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -146,8 +153,12 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../pics/logo.png" alt="" class="navbar-logo light-content">
+    <img src="../../pics/logo.png" alt="" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../../index.html">
-    <span class="navbar-title">Jose Miguel Leon P.</span>
+    <span class="navbar-title">Jose Miguel Leon</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -173,16 +184,12 @@ window.Quarto = {
 <span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../projects.html"> 
-<span class="menu-text">Projects</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../../media.html"> 
-<span class="menu-text">Media</span></a>
+<span class="menu-text">Gallery</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../about.html"> 
-<span class="menu-text">About</span></a>
+    <a class="nav-link" href="../../resources.html"> 
+<span class="menu-text">Resources</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -332,7 +339,7 @@ window.Quarto = {
 </tbody>
 </table>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>muestra<span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">8.103897</span> ,<span class="fl">6.032269</span>,<span class="fl">10.890451</span>,<span class="fl">10.080311</span>,<span class="fl">8.649592</span>,<span class="fl">9.601323</span>,<span class="fl">8.603231</span>,<span class="fl">7.745418</span>,<span class="fl">9.564388</span>,<span class="fl">8.812499</span>,<span class="fl">9.569101</span>,<span class="fl">9.855030</span>,<span class="fl">9.235493</span>, <span class="fl">12.510848</span>,<span class="fl">8.903146</span>,<span class="fl">8.936986</span>,<span class="fl">5.761009</span>,<span class="fl">9.073930</span>,<span class="fl">7.620851</span>,<span class="fl">7.177691</span>,<span class="fl">8.218177</span> ,<span class="fl">10.943572</span>, <span class="fl">10.246323</span>,<span class="fl">9.049131</span>,<span class="fl">6.459304</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>muestra<span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">8.103897</span> ,<span class="fl">6.032269</span>,<span class="fl">10.890451</span>,<span class="fl">10.080311</span>,<span class="fl">8.649592</span>,<span class="fl">9.601323</span>,<span class="fl">8.603231</span>,<span class="fl">7.745418</span>,<span class="fl">9.564388</span>,<span class="fl">8.812499</span>,<span class="fl">9.569101</span>,<span class="fl">9.855030</span>,<span class="fl">9.235493</span>, <span class="fl">12.510848</span>,<span class="fl">8.903146</span>,<span class="fl">8.936986</span>,<span class="fl">5.761009</span>,<span class="fl">9.073930</span>,<span class="fl">7.620851</span>,<span class="fl">7.177691</span>,<span class="fl">8.218177</span> ,<span class="fl">10.943572</span>, <span class="fl">10.246323</span>,<span class="fl">9.049131</span>,<span class="fl">6.459304</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </section>
@@ -416,25 +423,25 @@ window.Quarto = {
 </tbody>
 </table>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>arsenico<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="fl">0.1668462</span>,<span class="fl">0.1834053</span>,<span class="fl">0.1477304</span>,<span class="fl">0.1517635</span>,<span class="fl">0.1603168</span>,<span class="fl">0.1698843</span>,<span class="fl">0.1516698</span>,<span class="fl">0.2232762</span>,<span class="fl">0.1890869</span>,<span class="fl">0.1747316</span>,<span class="fl">0.1273578</span>,<span class="fl">0.215094</span>,<span class="fl">0.1523728</span>,<span class="fl">0.1663394</span>,<span class="fl">0.1865947</span>,<span class="fl">0.1580923</span>,<span class="fl">0.1299129</span>,<span class="fl">0.1715803</span>,<span class="fl">0.1140778</span>,<span class="fl">0.1999403</span>)</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>arsenico<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="fl">0.1668462</span>,<span class="fl">0.1834053</span>,<span class="fl">0.1477304</span>,<span class="fl">0.1517635</span>,<span class="fl">0.1603168</span>,<span class="fl">0.1698843</span>,<span class="fl">0.1516698</span>,<span class="fl">0.2232762</span>,<span class="fl">0.1890869</span>,<span class="fl">0.1747316</span>,<span class="fl">0.1273578</span>,<span class="fl">0.215094</span>,<span class="fl">0.1523728</span>,<span class="fl">0.1663394</span>,<span class="fl">0.1865947</span>,<span class="fl">0.1580923</span>,<span class="fl">0.1299129</span>,<span class="fl">0.1715803</span>,<span class="fl">0.1140778</span>,<span class="fl">0.1999403</span>)</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(arsenico)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(arsenico)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.1670037</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sd</span>(arsenico)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sd</span>(arsenico)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.02783384</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qt</span>(<span class="fl">0.995</span>,<span class="dv">19</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qt</span>(<span class="fl">0.995</span>,<span class="dv">19</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 2.860935</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(arsenico)<span class="sc">+</span><span class="fu">c</span>(<span class="sc">-</span><span class="fu">qt</span>(<span class="fl">0.995</span>,<span class="dv">19</span>)<span class="sc">*</span><span class="fu">sd</span>(arsenico)<span class="sc">/</span><span class="fu">sqrt</span>(<span class="dv">20</span>),<span class="fu">qt</span>(<span class="fl">0.995</span>,<span class="dv">19</span>)<span class="sc">*</span><span class="fu">sd</span>(arsenico)<span class="sc">/</span><span class="fu">sqrt</span>(<span class="dv">20</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(arsenico)<span class="sc">+</span><span class="fu">c</span>(<span class="sc">-</span><span class="fu">qt</span>(<span class="fl">0.995</span>,<span class="dv">19</span>)<span class="sc">*</span><span class="fu">sd</span>(arsenico)<span class="sc">/</span><span class="fu">sqrt</span>(<span class="dv">20</span>),<span class="fu">qt</span>(<span class="fl">0.995</span>,<span class="dv">19</span>)<span class="sc">*</span><span class="fu">sd</span>(arsenico)<span class="sc">/</span><span class="fu">sqrt</span>(<span class="dv">20</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.1491977 0.1848097</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>(<span class="fu">length</span>(arsenico)<span class="sc">-</span><span class="dv">1</span>)<span class="sc">*</span><span class="fu">sd</span>(arsenico)<span class="sc">*</span><span class="fu">c</span>(<span class="dv">1</span><span class="sc">/</span><span class="fu">qchisq</span>(<span class="fl">0.975</span>,<span class="dv">19</span>),<span class="dv">1</span><span class="sc">/</span><span class="fu">qchisq</span>(<span class="fl">0.025</span>,<span class="dv">19</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>(<span class="fu">length</span>(arsenico)<span class="sc">-</span><span class="dv">1</span>)<span class="sc">*</span><span class="fu">sd</span>(arsenico)<span class="sc">*</span><span class="fu">c</span>(<span class="dv">1</span><span class="sc">/</span><span class="fu">qchisq</span>(<span class="fl">0.975</span>,<span class="dv">19</span>),<span class="dv">1</span><span class="sc">/</span><span class="fu">qchisq</span>(<span class="fl">0.025</span>,<span class="dv">19</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 0.01609758 0.05937708</code></pre>
 </div>
@@ -551,24 +558,24 @@ window.Quarto = {
 </tbody>
 </table>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>nuevo<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="fl">17.63971</span>,<span class="fl">19.18418</span>,<span class="fl">19.61335</span>,<span class="fl">20.66206</span>,<span class="fl">25.07705</span>,<span class="fl">27.00823</span>,<span class="fl">16.37143</span>,<span class="fl">12.65593</span>,<span class="fl">14.89515</span>,<span class="fl">23.79106</span>)</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>nuevo<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="fl">17.63971</span>,<span class="fl">19.18418</span>,<span class="fl">19.61335</span>,<span class="fl">20.66206</span>,<span class="fl">25.07705</span>,<span class="fl">27.00823</span>,<span class="fl">16.37143</span>,<span class="fl">12.65593</span>,<span class="fl">14.89515</span>,<span class="fl">23.79106</span>)</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>actual<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="fl">21.26914</span>,<span class="fl">24.14610</span>,<span class="fl">29.23737</span>,<span class="fl">25.64860</span>,<span class="fl">23.44820</span>,<span class="fl">26.83353</span>,<span class="fl">21.90869</span>,<span class="fl">25.00543</span>,<span class="fl">25.87751</span>,<span class="fl">24.69202</span>)</span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>dif<span class="ot">&lt;-</span>nuevo<span class="sc">-</span>actual</span>
 <span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(dif)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(dif)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] -5.116844</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sd</span>(dif)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sd</span>(dif)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 4.722745</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qt</span>(<span class="fl">0.975</span>,<span class="dv">9</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qt</span>(<span class="fl">0.975</span>,<span class="dv">9</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 2.262157</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(dif)<span class="sc">+</span><span class="fu">c</span>(<span class="sc">-</span><span class="fu">qt</span>(<span class="fl">0.975</span>,<span class="dv">9</span>)<span class="sc">*</span><span class="fu">sd</span>(dif)<span class="sc">/</span><span class="fu">sqrt</span>(<span class="dv">10</span>),<span class="fu">qt</span>(<span class="fl">0.975</span>,<span class="dv">9</span>)<span class="sc">*</span><span class="fu">sd</span>(dif)<span class="sc">/</span><span class="fu">sqrt</span>(<span class="dv">10</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(dif)<span class="sc">+</span><span class="fu">c</span>(<span class="sc">-</span><span class="fu">qt</span>(<span class="fl">0.975</span>,<span class="dv">9</span>)<span class="sc">*</span><span class="fu">sd</span>(dif)<span class="sc">/</span><span class="fu">sqrt</span>(<span class="dv">10</span>),<span class="fu">qt</span>(<span class="fl">0.975</span>,<span class="dv">9</span>)<span class="sc">*</span><span class="fu">sd</span>(dif)<span class="sc">/</span><span class="fu">sqrt</span>(<span class="dv">10</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] -8.495292 -1.738396</code></pre>
 </div>
@@ -671,9 +678,9 @@ window.Quarto = {
 </tbody>
 </table>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>pob1 <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">0.3326</span>, <span class="fl">1.5008</span>, <span class="sc">-</span><span class="fl">2.1765</span>, <span class="fl">2.2790</span>, <span class="sc">-</span><span class="fl">1.0189</span>, <span class="fl">1.4064</span>, <span class="sc">-</span><span class="fl">0.1456</span>, <span class="fl">2.2994</span>, <span class="sc">-</span><span class="fl">0.9407</span>, <span class="sc">-</span><span class="fl">0.6975</span>, <span class="sc">-</span><span class="fl">2.2288</span>, <span class="fl">0.9060</span>, <span class="fl">1.0195</span>, <span class="fl">0.8002</span>, <span class="fl">0.3404</span>)</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>pob1 <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">0.3326</span>, <span class="fl">1.5008</span>, <span class="sc">-</span><span class="fl">2.1765</span>, <span class="fl">2.2790</span>, <span class="sc">-</span><span class="fl">1.0189</span>, <span class="fl">1.4064</span>, <span class="sc">-</span><span class="fl">0.1456</span>, <span class="fl">2.2994</span>, <span class="sc">-</span><span class="fl">0.9407</span>, <span class="sc">-</span><span class="fl">0.6975</span>, <span class="sc">-</span><span class="fl">2.2288</span>, <span class="fl">0.9060</span>, <span class="fl">1.0195</span>, <span class="fl">0.8002</span>, <span class="fl">0.3404</span>)</span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>pob2 <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">1.2545</span>, <span class="fl">1.8423</span>, <span class="fl">1.9791</span>, <span class="fl">4.6087</span>, <span class="fl">0.7123</span>, <span class="fl">1.4672</span>, <span class="sc">-</span><span class="fl">5.7277</span>, <span class="fl">2.6101</span>, <span class="sc">-</span><span class="fl">0.7495</span>, <span class="sc">-</span><span class="fl">1.9610</span>, <span class="sc">-</span><span class="fl">2.8334</span>, <span class="fl">1.1577</span>, <span class="fl">3.9082</span>, <span class="sc">-</span><span class="fl">1.2104</span>, <span class="sc">-</span><span class="fl">3.3756</span>, <span class="sc">-</span><span class="fl">1.9825</span>, <span class="sc">-</span><span class="fl">0.8446</span>, <span class="fl">3.1946</span>, <span class="fl">2.7747</span>, <span class="sc">-</span><span class="fl">1.0302</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>pob2 <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">1.2545</span>, <span class="fl">1.8423</span>, <span class="fl">1.9791</span>, <span class="fl">4.6087</span>, <span class="fl">0.7123</span>, <span class="fl">1.4672</span>, <span class="sc">-</span><span class="fl">5.7277</span>, <span class="fl">2.6101</span>, <span class="sc">-</span><span class="fl">0.7495</span>, <span class="sc">-</span><span class="fl">1.9610</span>, <span class="sc">-</span><span class="fl">2.8334</span>, <span class="fl">1.1577</span>, <span class="fl">3.9082</span>, <span class="sc">-</span><span class="fl">1.2104</span>, <span class="sc">-</span><span class="fl">3.3756</span>, <span class="sc">-</span><span class="fl">1.9825</span>, <span class="sc">-</span><span class="fl">0.8446</span>, <span class="fl">3.1946</span>, <span class="fl">2.7747</span>, <span class="sc">-</span><span class="fl">1.0302</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </section>
@@ -681,11 +688,11 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="ejemplos">Ejemplos</h3>
 <p>Primer punto: En la siguiente tabla se presentan los pesos en gramos, de dos grupos de conejos con diferentes dietas despues de 64 días de aplicadas.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>Warning: package 'knitr' was built under R version 4.4.3</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Crear los vectores</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Crear los vectores</span></span>
 <span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>dieta_a <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">800</span>, <span class="dv">850</span>, <span class="dv">900</span>, <span class="dv">870</span>, <span class="dv">890</span>, <span class="dv">960</span>, <span class="dv">970</span>, <span class="dv">950</span>, <span class="dv">880</span>, <span class="dv">900</span>)</span>
 <span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>dieta_b <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">700</span>, <span class="dv">780</span>, <span class="dv">700</span>, <span class="dv">900</span>, <span class="dv">800</span>, <span class="dv">780</span>, <span class="dv">850</span>, <span class="dv">890</span>)</span>
 <span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -702,7 +709,7 @@ window.Quarto = {
 <span id="cb23-15"><a href="#cb23-15" aria-hidden="true" tabindex="-1"></a><span class="fu">colnames</span>(tabla) <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Grupo"</span>, <span class="fu">paste0</span>(<span class="st">"V"</span>, <span class="dv">1</span><span class="sc">:</span>(<span class="fu">ncol</span>(tabla)<span class="sc">-</span><span class="dv">1</span>)))</span>
 <span id="cb23-16"><a href="#cb23-16" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb23-17"><a href="#cb23-17" aria-hidden="true" tabindex="-1"></a><span class="co"># Mostrar la tabla</span></span>
-<span id="cb23-18"><a href="#cb23-18" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(tabla, <span class="at">caption =</span> <span class="st">"Valores por grupo en formato ancho"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb23-18"><a href="#cb23-18" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(tabla, <span class="at">caption =</span> <span class="st">"Valores por grupo en formato ancho"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Valores por grupo en formato ancho</caption>
@@ -766,11 +773,11 @@ window.Quarto = {
 \bar{x} = \dfrac{1}{n}\sum_{i=1}^nx_i
 \]</span></p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(dieta_a)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(dieta_a)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 897</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(dieta_b)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(dieta_b)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 800</code></pre>
 </div>
@@ -787,11 +794,11 @@ s^2 = \dfrac{1}{n-1}\sum_{i=1}^n(x_i-\bar{x})^2
 \]</span></p>
 <p>La estimación puntual para la varianza de los pesos, en gramos al cuadrado, del grupo A de conejos es: 2756.67 g^2</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">var</span>(dieta_a),<span class="dv">2</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">var</span>(dieta_a),<span class="dv">2</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 2756.67</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">var</span>(dieta_b),<span class="dv">2</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">var</span>(dieta_b),<span class="dv">2</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 5914.29</code></pre>
 </div>
@@ -812,7 +819,7 @@ t = \dfrac{\bar{x}-\mu_0}{s/\sqrt{n}}
 \]</span></p>
 <p>Note que, en nuestro caso particular, para el grupo que recibio la dieta A, <span class="math inline">\(\bar{x}=897\)</span>, <span class="math inline">\(\mu_0=950\)</span>, <span class="math inline">\(s = \sqrt{2756.67} = 52.5\)</span> y <span class="math inline">\(n=10\)</span>.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="fu">t.test</span>(dieta_a, <span class="at">mu =</span> <span class="dv">950</span>, <span class="at">alternative =</span> <span class="st">"greater"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="fu">t.test</span>(dieta_a, <span class="at">mu =</span> <span class="dv">950</span>, <span class="at">alternative =</span> <span class="st">"greater"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
     One Sample t-test
@@ -832,7 +839,7 @@ mean of x
 <p>Rechazar <span class="math inline">\(H_0\)</span> si <span class="math inline">\(t &gt; t_\alpha\)</span> donde <span class="math inline">\(t_\alpha = t_{0.05,9}\)</span></p>
 <p>El valor de <span class="math inline">\(t_{0.05,9}\approx 1.83\)</span> obtenido a través de:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb34"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qt</span>(<span class="fl">0.05</span>,<span class="dv">9</span>,<span class="at">lower.tail =</span> F)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qt</span>(<span class="fl">0.05</span>,<span class="dv">9</span>,<span class="at">lower.tail =</span> F)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 1.833113</code></pre>
 </div>
@@ -871,7 +878,7 @@ F &gt; F_{\alpha/2;\, n_1 - 1,\, n_2 - 1}
 \]</span></p>
 <p>Donde <span class="math inline">\(F =0.466\)</span> y <span class="math inline">\(F_{\alpha/2;\, n_1 - 1,\, n_2 - 1}=F_{0.01/2;\,9,\, 7}=8.51\)</span>. Además, <span class="math inline">\(\text{p-value}=0.28\)</span></p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="fu">var.test</span>(dieta_a,dieta_b, <span class="at">alternative =</span> <span class="st">"two.sided"</span>, <span class="at">coef.level =</span> <span class="fl">0.99</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="fu">var.test</span>(dieta_a,dieta_b, <span class="at">alternative =</span> <span class="st">"two.sided"</span>, <span class="at">coef.level =</span> <span class="fl">0.99</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
     F test to compare two variances
@@ -885,7 +892,7 @@ sample estimates:
 ratio of variances 
          0.4661031 </code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb38"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qf</span>(<span class="fl">0.01</span><span class="sc">/</span><span class="dv">2</span>,<span class="dv">9</span>,<span class="dv">7</span>,<span class="at">lower.tail =</span> F)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qf</span>(<span class="fl">0.01</span><span class="sc">/</span><span class="dv">2</span>,<span class="dv">9</span>,<span class="dv">7</span>,<span class="at">lower.tail =</span> F)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 8.513823</code></pre>
 </div>
@@ -905,13 +912,13 @@ S_p = \sqrt{\frac{60295.77}{16}} = 61.39
 \]</span></p>
 <p>Obtenemos un valor del estadístico T = 0.75 que comparamos con el valor de una t con 16 grados de libertad al nivel de significacncia del 1% con lo que obtenemos <span class="math inline">\(t_c=2.58\)</span></p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb40"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qt</span>(<span class="fl">0.01</span>,<span class="dv">16</span>,<span class="at">lower.tail =</span> F)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qt</span>(<span class="fl">0.01</span>,<span class="dv">16</span>,<span class="at">lower.tail =</span> F)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] 2.583487</code></pre>
 </div>
 </div>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb42"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="fu">t.test</span>(dieta_a, dieta_b, <span class="at">var.equal =</span> <span class="cn">TRUE</span>, <span class="at">alternative =</span> <span class="st">"two.sided"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="fu">t.test</span>(dieta_a, dieta_b, <span class="at">var.equal =</span> <span class="cn">TRUE</span>, <span class="at">alternative =</span> <span class="st">"two.sided"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
     Two Sample t-test
@@ -954,12 +961,12 @@ T = \frac{897 - 800}{64.31 \cdot \sqrt{\frac{1}{10} + \frac{1}{8}}}
 \]</span></p>
 <p>Obtenemos un valor de la estadística <span class="math display">\[ T = 3.18 \]</span>, que comparamos con el valor crítico de una t con <span class="math display">\[ 16 \]</span> grados de libertad.</p>
 <div class="callout callout-style-default callout-warning no-icon callout-titled" style="text-align: justify;">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-📚 <strong>Bibliografía</strong>
+<span class="screen-reader-only">Warning</span>📚 <strong>Bibliografía</strong>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -1031,13 +1038,14 @@ T = \frac{897 - 800}{64.31 \cdot \sqrt{\frac{1}{10} + \frac{1}{8}}}
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -1380,6 +1388,19 @@ T = \frac{897 - 800}{64.31 \cdot \sqrt{\frac{1}{10} + \frac{1}{8}}}
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Copyright © 2026 Jose Leon</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Built with <a href="https://quarto.org">Quarto</a></p>
+</div>
+  </div>
+</footer>
 
 
 
